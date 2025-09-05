@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-pop舞蹈世界 - 韓國流行舞蹈介紹</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 導航欄 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-music"></i>
+                <span>K-pop舞蹈世界</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">首頁</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">關於K-pop</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#dances" class="nav-link">經典舞蹈</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#artists" class="nav-link">知名團體</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">聯絡我們</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首頁橫幅 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">探索K-pop舞蹈的魅力</h1>
+            <p class="hero-subtitle">從經典到現代，感受韓國流行音樂舞蹈的無限魅力</p>
+            <button class="cta-button" onclick="scrollToSection('about')">
+                <i class="fas fa-play"></i>
+                開始探索
+            </button>
+        </div>
+        <div class="hero-video">
+            <div class="video-placeholder">
+                <i class="fas fa-video"></i>
+                <p>K-pop舞蹈影片</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於K-pop -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">什麼是K-pop舞蹈？</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>K-pop舞蹈是韓國流行音樂（Korean Pop）中不可或缺的重要元素，它結合了多種舞蹈風格，包括嘻哈、爵士、現代舞等，創造出獨特而富有感染力的表演形式。</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-sync-alt"></i>
+                            <h3>同步性</h3>
+                            <p>團體成員動作高度一致，展現完美的團隊合作</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-fire"></i>
+                            <h3>爆發力</h3>
+                            <p>充滿活力的動作設計，展現青春與熱情</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-star"></i>
+                            <h3>視覺效果</h3>
+                            <p>精心設計的隊形變化和視覺衝擊</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-users"></i>
+                        <p>K-pop團體表演</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 經典舞蹈 -->
+    <section id="dances" class="dances-section">
+        <div class="container">
+            <h2 class="section-title">經典K-pop舞蹈</h2>
+            <div class="dances-grid">
+                <div class="dance-card">
+                    <div class="dance-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="dance-content">
+                        <h3>Gangnam Style</h3>
+                        <p class="artist">PSY</p>
+                        <p class="description">2012年風靡全球的騎馬舞，成為K-pop國際化的里程碑</p>
+                        <div class="dance-tags">
+                            <span class="tag">經典</span>
+                            <span class="tag">國際化</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dance-card">
+                    <div class="dance-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="dance-content">
+                        <h3>Dynamite</h3>
+                        <p class="artist">BTS</p>
+                        <p class="description">充滿活力的復古風格舞蹈，展現BTS的獨特魅力</p>
+                        <div class="dance-tags">
+                            <span class="tag">復古</span>
+                            <span class="tag">活力</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dance-card">
+                    <div class="dance-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="dance-content">
+                        <h3>How You Like That</h3>
+                        <p class="artist">BLACKPINK</p>
+                        <p class="description">強烈的節拍配合帥氣的舞蹈動作，展現Girl Crush風格</p>
+                        <div class="dance-tags">
+                            <span class="tag">Girl Crush</span>
+                            <span class="tag">帥氣</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dance-card">
+                    <div class="dance-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="dance-content">
+                        <h3>Next Level</h3>
+                        <p class="artist">aespa</p>
+                        <p class="description">未來感十足的舞蹈，融合科技與藝術的完美結合</p>
+                        <div class="dance-tags">
+                            <span class="tag">未來感</span>
+                            <span class="tag">科技</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dance-card">
+                    <div class="dance-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="dance-content">
+                        <h3>Love Shot</h3>
+                        <p class="artist">EXO</p>
+                        <p class="description">性感而優雅的舞蹈，展現成熟男性的魅力</p>
+                        <div class="dance-tags">
+                            <span class="tag">性感</span>
+                            <span class="tag">優雅</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dance-card">
+                    <div class="dance-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="dance-content">
+                        <h3>Cheer Up</h3>
+                        <p class="artist">TWICE</p>
+                        <p class="description">可愛活潑的舞蹈，充滿青春活力的少女風格</p>
+                        <div class="dance-tags">
+                            <span class="tag">可愛</span>
+                            <span class="tag">青春</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 知名團體 -->
+    <section id="artists" class="artists-section">
+        <div class="container">
+            <h2 class="section-title">知名K-pop團體</h2>
+            <div class="artists-grid">
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3>BTS</h3>
+                        <p class="genre">Hip-Hop / Pop</p>
+                        <p class="description">全球最受歡迎的K-pop男團，以深刻的歌詞和精湛的舞蹈聞名</p>
+                        <div class="achievements">
+                            <span class="achievement">Billboard冠軍</span>
+                            <span class="achievement">格萊美提名</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3>BLACKPINK</h3>
+                        <p class="genre">Hip-Hop / Pop</p>
+                        <p class="description">全球最成功的K-pop女團，以強烈的Girl Crush風格著稱</p>
+                        <div class="achievements">
+                            <span class="achievement">YouTube破億</span>
+                            <span class="achievement">國際巡演</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3>TWICE</h3>
+                        <p class="genre">Pop / Dance</p>
+                        <p class="description">以可愛活潑風格聞名的女團，擁有眾多熱門歌曲</p>
+                        <div class="achievements">
+                            <span class="achievement">多首冠軍曲</span>
+                            <span class="achievement">亞洲巡演</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="artist-card">
+                    <div class="artist-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="artist-info">
+                        <h3>EXO</h3>
+                        <p class="genre">Pop / R&B</p>
+                        <p class="description">以精湛的舞蹈和歌唱實力聞名的男團</p>
+                        <div class="achievements">
+                            <span class="achievement">舞蹈實力</span>
+                            <span class="achievement">歌唱技巧</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡我們 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">聯絡我們</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>與我們分享你的K-pop舞蹈心得</h3>
+                    <p>歡迎分享你對K-pop舞蹈的看法，或是推薦你喜歡的舞蹈影片！</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>kpopdance@example.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <span>+886-2-1234-5678</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fab fa-instagram"></i>
+                            <span>@kpopdanceworld</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="電子郵件" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="分享您的K-pop舞蹈心得..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            發送訊息
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>K-pop舞蹈世界</h3>
+                    <p>探索韓國流行音樂舞蹈的無限魅力</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速連結</h4>
+                    <ul>
+                        <li><a href="#home">首頁</a></li>
+                        <li><a href="#about">關於K-pop</a></li>
+                        <li><a href="#dances">經典舞蹈</a></li>
+                        <li><a href="#artists">知名團體</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>社群媒體</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 K-pop舞蹈世界. 版權所有.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
